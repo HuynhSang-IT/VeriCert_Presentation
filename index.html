@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VeriCert - Pitch Deck</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/theme/black.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* === GIAO DIỆN GALAXY CHUẨN STARTUP === */
+        :root { --primary: #00f2ff; --secondary: #0061ff; --accent: #ff0055; --bg-dark: #050a14; }
+        body { font-family: 'Montserrat', sans-serif !important; background-color: var(--bg-dark); }
+        .reveal { color: #fff; }
+        
+        /* Background động nhẹ nhàng */
+        body::before {
+            content: ""; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle at 15% 50%, rgba(0, 97, 255, 0.15), transparent 30%),
+                        radial-gradient(circle at 85% 30%, rgba(255, 0, 85, 0.1), transparent 30%);
+            z-index: -1;
+        }
+
+        /* Card kính mờ */
+        .glass {
+            background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 15px; padding: 20px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37); margin: 10px 0;
+        }
+
+        /* Chữ Gradient */
+        .grad-text {
+            background: linear-gradient(90deg, var(--primary), #fff, var(--secondary));
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: 800;
+            text-transform: uppercase; letter-spacing: 1px;
+        }
+
+        /* Layout Utilities */
+        .col-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+        .col-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; }
+        .text-left { text-align: left; }
+        .big-num { font-size: 2.5em; font-weight: bold; color: var(--primary); display: block; }
+        
+        /* Team Avatar */
+        .avatar-circle {
+            width: 80px; height: 80px; border-radius: 50%; background: #222; margin: 0 auto 10px;
+            border: 2px solid var(--primary); display: flex; align-items: center; justify-content: center; font-size: 1.5em;
+        }
+
+        /* Backup Slide Marker */
+        .backup-slide { border: 2px dashed var(--accent); background: rgba(20, 0, 5, 0.9) !important; }
+        .backup-tag { position: absolute; top: 0; right: 0; background: var(--accent); color: white; padding: 5px 15px; font-size: 0.5em; border-bottom-left-radius: 10px; }
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+
+            <section>
+                <h1 class="grad-text" style="font-size: 3.5em;">VeriCert</h1>
+                <p style="letter-spacing: 3px;">HỆ THỐNG XÁC THỰC VĂN BẰNG SỐ</p>
+                <div class="glass" style="display: inline-block; margin-top: 30px;">
+                    <p style="font-size: 0.7em;">ĐỀ ÁN KHỞI NGHIỆP</p>
+                    <hr style="opacity: 0.3;">
+                    <p style="font-size: 0.5em;">Nhóm thực hiện: [Tên Nhóm]</p>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="grad-text">Đội Ngũ Dự Án</h2>
+                <div class="col-3">
+                    <div class="glass">
+                        <div class="avatar-circle"><i class="fas fa-user-tie"></i></div>
+                        <h5>[Tên Bạn]</h5>
+                        <p style="font-size: 0.5em;">Trưởng nhóm / CEO</p>
+                    </div>
+                    <div class="glass">
+                        <div class="avatar-circle"><i class="fas fa-code"></i></div>
+                        <h5>[Tên B]</h5>
+                        <p style="font-size: 0.5em;">Kỹ thuật / CTO</p>
+                    </div>
+                    <div class="glass">
+                        <div class="avatar-circle"><i class="fas fa-chart-line"></i></div>
+                        <h5>[Tên C]</h5>
+                        <p style="font-size: 0.5em;">Kinh doanh / CMO</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h3>Vấn Đề & Bối Cảnh</h3>
+                <div class="col-2">
+                    <div class="glass text-left">
+                        <h4 style="color: var(--accent);">Thực trạng</h4>
+                        <ul style="font-size: 0.6em;">
+                            <li>Bằng giả ngày càng tinh vi.</li>
+                            <li>Xác minh thủ công tốn <strong>3-7 ngày</strong>.</li>
+                            <li>Niềm tin xã hội bị xói mòn.</li>
+                        </ul>
+                    </div>
+                    <div class="glass text-left">
+                        <h4 style="color: var(--primary);">Hậu quả</h4>
+                        <ul style="font-size: 0.6em;">
+                            <li><strong>Trường:</strong> Tốn kho bãi, nhân sự.</li>
+                            <li><strong>HR:</strong> Rủi ro tuyển sai người.</li>
+                            <li><strong>SV:</strong> Dễ mất bằng, khó cấp lại.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="grad-text">Giải Pháp VeriCert</h2>
+                <p>Nền tảng Blockchain "All-in-one"</p>
+                <div class="col-3" style="margin-top: 30px;">
+                    <div class="glass fragment fade-up">
+                        <i class="fas fa-university" style="font-size: 2em; color: var(--secondary);"></i>
+                        <p style="font-size: 0.6em;"><strong>Portal Nhà trường</strong><br>Phát hành & Ký số</p>
+                    </div>
+                    <div class="glass fragment fade-up">
+                        <i class="fas fa-link" style="font-size: 2em; color: var(--primary);"></i>
+                        <p style="font-size: 0.6em;"><strong>Blockchain Network</strong><br>Lưu trữ Hash bất biến</p>
+                    </div>
+                    <div class="glass fragment fade-up">
+                        <i class="fas fa-search" style="font-size: 2em; color: #00ff88;"></i>
+                        <p style="font-size: 0.6em;"><strong>Web/App Tra cứu</strong><br>Xác thực công khai</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h3>Cơ Chế Hoạt Động (3 Bước)</h3>
+                <div style="display: flex; align-items: center; justify-content: center; gap: 15px;">
+                    <div class="glass fragment" style="width: 30%;">
+                        <h4 style="color: var(--secondary);">1. Số hóa</h4>
+                        <p style="font-size: 0.5em;">Trường Upload file & Ký số (Digital Signature).</p>
+                    </div>
+                    <i class="fas fa-arrow-right"></i>
+                    <div class="glass fragment" style="width: 30%;">
+                        <h4 style="color: var(--primary);">2. Lưu trữ</h4>
+                        <p style="font-size: 0.5em;">Mã Hash được ghi lên Smart Contract.</p>
+                    </div>
+                    <i class="fas fa-arrow-right"></i>
+                    <div class="glass fragment" style="width: 30%;">
+                        <h4 style="color: #00ff88;">3. Xác thực</h4>
+                        <p style="font-size: 0.5em;">Quét QR -> So khớp Hash -> Kết quả.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h3>Công Nghệ Đề Xuất</h3>
+                <div class="col-2">
+                    <div class="glass text-left">
+                        <p><i class="fas fa-cube" style="color: var(--primary);"></i> <strong>Blockchain:</strong> Polygon / Hyperledger.</p>
+                        <p style="font-size: 0.6em; opacity: 0.7;">(Phí thấp, tốc độ cao)</p>
+                    </div>
+                    <div class="glass text-left">
+                        <p><i class="fas fa-code" style="color: var(--secondary);"></i> <strong>Backend:</strong> NodeJS, GoLang.</p>
+                        <p style="font-size: 0.6em; opacity: 0.7;">(Xử lý nghiệp vụ)</p>
+                    </div>
+                    <div class="glass text-left">
+                        <p><i class="fas fa-mobile-alt" style="color: var(--accent);"></i> <strong>App:</strong> Flutter / ReactJS.</p>
+                        <p style="font-size: 0.6em; opacity: 0.7;">(Đa nền tảng)</p>
+                    </div>
+                    <div class="glass text-left">
+                        <p><i class="fas fa-database" style="color: #00ff88;"></i> <strong>Storage:</strong> IPFS / Cloud.</p>
+                        <p style="font-size: 0.6em; opacity: 0.7;">(Lưu file PDF mã hóa)</p>
+                    </div>
+                </div>
+            </section>
+
+            <section data-background-color="#000">
+                <h2 class="grad-text">Tại sao chọn VeriCert?</h2>
+                <div class="col-3">
+                    <div class="glass fragment zoom-in" style="border-top: 3px solid var(--accent);">
+                        <i class="fas fa-shield-alt" style="font-size: 2.5em; color: var(--accent);"></i>
+                        <h4>Tamper-proof</h4>
+                        <p style="font-size: 0.5em;">Chống giả mạo tuyệt đối. Không thể sửa đổi lịch sử.</p>
+                    </div>
+                    <div class="glass fragment zoom-in" style="border-top: 3px solid var(--primary);">
+                        <i class="fas fa-bolt" style="font-size: 2.5em; color: var(--primary);"></i>
+                        <h4>Instant Verify</h4>
+                        <p style="font-size: 0.5em;">Rút ngắn thời gian từ 7 ngày -> <strong>3 giây</strong>.</p>
+                    </div>
+                    <div class="glass fragment zoom-in" style="border-top: 3px solid #00ff88;">
+                        <i class="fas fa-user-check" style="font-size: 2.5em; color: #00ff88;"></i>
+                        <h4>Ownership</h4>
+                        <p style="font-size: 0.5em;">Sinh viên thực sự sở hữu văn bằng số trọn đời.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h3>Dung Lượng Thị Trường</h3>
+                <div class="r-stack">
+                    <div class="glass fragment fade-out" style="width: 80%;">
+                        <h4 style="color: var(--secondary);">TAM (Tổng thể)</h4>
+                        <p>Toàn bộ hệ thống giáo dục VN (230 ĐH, 400 CĐ, Trung tâm...).</p>
+                    </div>
+                    <div class="glass fragment fade-in-then-out" style="width: 70%; background: rgba(0, 97, 255, 0.2);">
+                        <h4 style="color: var(--primary);">SAM (Khả dụng)</h4>
+                        <p>Khối ĐH, CĐ chính quy (~500 trường). Nhu cầu quản lý cao.</p>
+                    </div>
+                    <div class="glass fragment fade-in" style="width: 60%; background: rgba(0, 242, 255, 0.2);">
+                        <h4 style="color: #00ff88;">SOM (Mục tiêu)</h4>
+                        <p><strong>10-20 Trường</strong> ĐH Tư thục/Tiên phong tại khu vực.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h3>Mô Hình Kinh Doanh (B2B)</h3>
+                <div class="col-2">
+                    <div class="glass">
+                        <h5>Khách hàng trả tiền</h5>
+                        <hr>
+                        <p style="font-size: 0.6em;"><strong>Các trường ĐH/CĐ</strong><br>(Issuers)</p>
+                    </div>
+                    <div class="glass">
+                        <h5>Người dùng hưởng lợi</h5>
+                        <hr>
+                        <p style="font-size: 0.6em;"><strong>Doanh nghiệp & Sinh viên</strong><br>(Verifiers & Users)</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h3>Dòng Doanh Thu</h3>
+                <div class="col-2">
+                    <div class="glass">
+                        <span class="big-num">25.000đ</span>
+                        <p style="font-size: 0.5em; text-transform: uppercase;">Phí phát hành / Văn bằng</p>
+                    </div>
+                    <div class="glass">
+                        <span class="big-num">50tr</span>
+                        <p style="font-size: 0.5em; text-transform: uppercase;">Phí duy trì / Năm (Mỗi trường)</p>
+                    </div>
+                </div>
+                <div class="glass fragment" style="margin-top: 20px;">
+                    <p style="font-size: 0.6em;"><em>Dự kiến: 20 trường x 5.000 SV = ~3.5 Tỷ VNĐ/Năm</em></p>
+                </div>
+            </section>
+
+            <section>
+                <h3>MVP & Thử Nghiệm</h3>
+                <p style="font-size: 0.7em;">Pilot tại Khoa CNTT - Trường [Tên Trường]</p>
+                <div class="col-3" style="margin-top: 30px;">
+                    <div class="glass">
+                        <h4 style="color: var(--accent);">50</h4>
+                        <p style="font-size: 0.5em;">Chứng chỉ mẫu</p>
+                    </div>
+                    <div class="glass">
+                        <h4 style="color: var(--primary);">100%</h4>
+                        <p style="font-size: 0.5em;">Phát hiện bằng giả</p>
+                    </div>
+                    <div class="glass">
+                        <h4 style="color: #00ff88;">2.5s</h4>
+                        <p style="font-size: 0.5em;">Tốc độ xác thực</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h3>Kế Hoạch Phát Triển</h3>
+                <div style="font-size: 0.6em; text-align: left; margin-left: 20%;">
+                    <div class="fragment fade-right" style="margin-bottom: 20px; border-left: 4px solid var(--secondary); padding-left: 20px;">
+                        <strong style="color: var(--secondary);">Giai đoạn 1 (0-6 tháng):</strong>
+                        <p>Xây dựng MVP. Pilot tại 01 đơn vị nhỏ.</p>
+                    </div>
+                    <div class="fragment fade-right" style="margin-bottom: 20px; border-left: 4px solid var(--primary); padding-left: 20px;">
+                        <strong style="color: var(--primary);">Giai đoạn 2 (7-18 tháng):</strong>
+                        <p>Ra mắt bản Thương mại v1.0. Ký 5-10 trường ĐH.</p>
+                    </div>
+                    <div class="fragment fade-right" style="border-left: 4px solid var(--accent); padding-left: 20px;">
+                        <strong style="color: var(--accent);">Giai đoạn 3 (19-36 tháng):</strong>
+                        <p>Mở rộng hệ sinh thái. Tích hợp API LinkedIn/TopCV.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="grad-text">Lời Kêu Gọi</h2>
+                <div class="glass">
+                    <p>Chúng tôi tìm kiếm sự hỗ trợ kết nối từ Nhà trường để triển khai thí điểm (Pilot).</p>
+                    <p style="font-size: 0.7em; margin-top: 20px; color: var(--primary);">"Hãy cùng VeriCert xóa bỏ vấn nạn bằng giả."</p>
+                </div>
+            </section>
+
+            <section>
+                <h1 class="grad-text">Cảm Ơn!</h1>
+                <div class="col-2">
+                    <div class="text-left">
+                        <p>Mời thầy cô và các bạn quét mã để:</p>
+                        <ul style="font-size: 0.6em;">
+                            <li><i class="fas fa-mobile-alt"></i> Trải nghiệm Demo xác thực.</li>
+                            <li><i class="fas fa-question-circle"></i> Gửi câu hỏi cho nhóm.</li>
+                        </ul>
+                        <p style="font-size: 0.6em; margin-top: 20px;">Liên hệ: team@vericert.com</p>
+                    </div>
+                    <div class="glass" style="background: white; width: 200px; height: 200px; display: flex; align-items: center; justify-content: center; margin: 0 auto;">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://vericert.demo" alt="Scan Me">
+                    </div>
+                </div>
+            </section>
+
+            <section class="backup-slide">
+                <div class="backup-tag">BACKUP 01</div>
+                <h3>Chi Tiết Tài Chính (P&L)</h3>
+                <table style="font-size: 0.5em; width: 100%;">
+                    <tr><td>Doanh thu (Năm 2)</td><td>~3.5 Tỷ VNĐ</td></tr>
+                    <tr><td>Chi phí Server (Cloud)</td><td>~240 Triệu/Năm</td></tr>
+                    <tr><td>Chi phí Marketing</td><td>~500 Triệu/Năm</td></tr>
+                    <tr><td>Lương Nhân sự</td><td>~1.5 Tỷ/Năm</td></tr>
+                    <tr><td><strong>Lợi Nhuận Dự Kiến</strong></td><td><strong>~1.2 Tỷ VNĐ</strong></td></tr>
+                </table>
+            </section>
+
+            <section class="backup-slide">
+                <div class="backup-tag">BACKUP 02</div>
+                <h3>Cơ Sở Pháp Lý</h3>
+                <div class="text-left" style="font-size: 0.6em;">
+                    <p><strong>Luật Giao dịch điện tử 2023:</strong> Công nhận giá trị pháp lý của thông điệp dữ liệu.</p>
+                    <p><strong>Nghị định 130/2018/NĐ-CP:</strong> Quy định chi tiết về Chữ ký số và chứng thư số.</p>
+                </div>
+            </section>
+            
+            <section class="backup-slide">
+                <div class="backup-tag">BACKUP 03</div>
+                <h3>So Sánh Đối Thủ</h3>
+                <table style="font-size: 0.5em; width: 100%;">
+                    <thead><tr><th>Tiêu chí</th><th>Bằng Giấy</th><th>Database Tập trung</th><th>VeriCert</th></tr></thead>
+                    <tbody>
+                        <tr><td>Chống giả</td><td>Thấp</td><td>Trung bình</td><td><strong>Tuyệt đối</strong></td></tr>
+                        <tr><td>Rủi ro</td><td>Mất/Hỏng</td><td>Hack/Sửa điểm</td><td><strong>Không</strong></td></tr>
+                        <tr><td>Tốc độ</td><td>3-7 ngày</td><td>Nhanh</td><td><strong>Tức thì</strong></td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true, transition: 'convex', slideNumber: true, controls: true
+        });
+    </script>
+</body>
+</html>
